@@ -1,0 +1,297 @@
+*{    
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial;
+}
+ 
+body{  
+    background:#afaeae;
+}
+
+
+
+header{
+    background:#111;
+    color:white;
+    padding:20px;
+    text-align:center;
+}
+
+nav{
+    margin-top:15px;
+}
+
+nav a{
+    color:white;
+    text-decoration:none;
+    margin:0 15px;
+    font-size:18px;
+}
+
+nav a:hover{
+    color:#a1a1a1;
+}
+
+
+
+.banner{
+    background:linear-gradient(90deg,#000000,#525252);
+    color:white;
+    text-align:center;
+    padding:40px;
+}
+
+.banner h2{
+    font-size:40px;
+}
+
+.banner p{
+    margin-top:10px;
+    font-size:20px;
+}
+
+
+
+.produtos{
+    display:flex;
+    justify-content:center;
+    gap:30px;
+    flex-wrap:wrap;
+    padding:40px;
+}
+
+.produto{
+    width:220px;
+    background:white;
+    border-radius:15px;
+    overflow:hidden;
+    text-align:center;
+    box-shadow:0 0 10px rgb(0, 0, 0);
+    transition:0.3s;
+}
+
+.produto:hover{
+    transform:scale(1.05);
+}
+
+.produto img{
+    width:100%;
+    height:220px;
+    object-fit:cover;
+}
+
+.produto h2{
+    margin-top:15px;
+}
+
+.preco{
+    color:green;
+    font-size:22px;
+    font-weight:bold;
+    margin:10px 0;
+}
+
+
+
+button{
+    border:none;
+    background:#000000;
+    color:white;
+    padding:10px;
+    width:80%;
+    margin-bottom:15px;
+    border-radius:8px;
+    cursor:pointer;
+    font-size:16px;
+}
+
+button:hover{
+    background:#848484;
+}
+
+
+
+.carrinho{
+    background:rgb(255, 255, 255);
+    width:90%;
+    max-width:700px;
+    margin:30px auto;
+    padding:20px;
+    border-radius:15px;
+    box-shadow:0 5px 15px rgba(0,0,0,0.1);
+}
+
+.carrinho h2{
+    text-align:center;
+    margin-bottom:20px;
+}
+
+#listaCarrinho{
+    list-style:none;
+}
+
+#listaCarrinho li{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    background:#f1f1f1;
+    padding:10px;
+    margin-bottom:10px;
+    border-radius:8px;
+}
+
+.remover{
+    background:red;
+    width:40px;
+    padding:5px;
+}
+
+.total{
+    text-align:center;
+    font-size:24px;
+    margin:20px 0;
+}
+
+.pagar{
+    width:100%;
+    background:#000000;
+}
+
+.pagar:hover{
+    background:#616161;
+}
+
+
+footer{
+    background:#111;
+    color:white;
+    text-align:center;
+    padding:20px;
+    margin-top:30px;
+}
+
+.role{
+    display: flex;
+    gap: 80px;
+    width: max-content;
+}
+
+.role span{
+    color: rgb(0, 0, 0);
+    font-size:10px;
+    text-transform:uppercase;
+    letter-spacing:2px;
+    white-space:nowrap;
+}
+
+
+footer {
+    background: #111;
+    color: white;
+    padding: 40px 20px;
+    margin-top: 30px;
+}
+
+.footer-container {
+    display: flex;
+    justify-content: space-around;
+    flex-wrap: wrap;
+    gap: 30px;
+    max-width: 1000px;
+    margin: 0 auto;
+    text-align: left;
+}
+
+.footer-secao {
+    flex: 1;
+    min-width: 200px;
+}
+
+.footer-secao h3 {
+    margin-bottom: 15px;
+    color: #797979; 
+}
+
+.footer-secao a {
+    color: #ccc;
+    text-decoration: none;
+    line-height: 2;
+}
+
+.footer-secao a:hover {
+    color: white;
+}
+
+.copyright {
+    text-align: center;
+    margin-top: 30px;
+    padding-top: 20px;
+    border-top: 1px solid #333;
+    font-size: 14px;
+    color: #777;
+}
+
+.role-container {
+    overflow: hidden; 
+    width: 100%;
+}
+
+.role {
+    display: flex;
+    gap: 80px;
+    white-space: nowrap;
+    animation: deslizar 15s linear infinite;
+    width: max-content; 
+}
+
+@keyframes deslizar {
+    0% { transform: translateX(0); }
+    100% { transform: translateX(-50%); } 
+}
+
+.topo {
+    width: 100%;
+    overflow: hidden;
+    background: #757575; 
+    padding: 10px 0;
+}
+
+.role span {
+    color: #000000;
+    font-size: 10px;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    white-space: nowrap;
+    text-shadow: 1px 1px 2px #000; 
+}
+
+header {
+    background: #111;
+    padding: 20px;
+    text-align: center;
+    position: relative; 
+}
+
+.logo {
+    position: absolute; 
+    left: 20px;        
+    top: 15px;         
+}
+
+.logo img {
+    width: 60px;       
+    height: 60px;      
+    border-radius: 50%; 
+    object-fit: cover;  
+    border: 2px solid white; 
+}
+
+
+@media (max-width: 600px) {
+    .logo {
+        position: static; 
+        margin-bottom: 10px;
+    }
+}
+
